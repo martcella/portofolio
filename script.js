@@ -1,12 +1,25 @@
 // ====== DAFTAR SERTIFIKAT ======
 // Tambah/ubah sertifikat di sini. Letakkan gambarnya di folder assets/sertifikat/
 const sertifikat = [
-  { nama: 'Nama Sertifikat 1', penerbit: 'Penerbit, 2025', file: 'sertifikat-1.jpeg' },
-  { nama: 'Nama Sertifikat 2', penerbit: 'Penerbit, 2025', file: 'sertifikat-2.jpeg' },
-  { nama: 'Nama Sertifikat 3', penerbit: 'Penerbit, 2025', file: 'sertifikat-3.jpeg' },
-  { nama: 'Nama Sertifikat 4', penerbit: 'Penerbit, 2024', file: 'sertifikat-4.jpeg' },
-  //{ nama: 'Nama Sertifikat 5', penerbit: 'Penerbit, 2024', file: 'sertifikat-5.png' },
-  //{ nama: 'Nama Sertifikat 6', penerbit: 'Penerbit, 2024', file: 'sertifikat-6.png' }
+  { nama: 'Sertifikat Kompetensi Pemrogram Web Yunior', penerbit: 'Lembaga Sertifikasi Profesi Telematika Profesional Indonesia, 2026', file: 'sertifikat-1.jpeg' },
+  { nama: 'Sertifikat Wisudawan Predikat Kelulusan Cumlaude', penerbit: 'Program Studi Teknik Informatika Universitas Duta Bangsa Surakarta, 2026', file: 'sertifikat-2.jpeg' },
+  { nama: 'Solo Techno On Ramadhan 2.0', penerbit: 'Solo Techno Incubator, 2026', file: 'sertifikat-3.jpg' },
+  { nama: 'Codelab Studio Indonesia Machine Learning Workshop', penerbit: 'Codelab Studio Indonesia, 2026', file: 'sertifikat-4.png' },
+  { nama: 'Surat Keterangan Magang Riset, Inkubator Bisnis dan Teknologi', penerbit: 'UPTD Kawasan Sains dan Teknologi Solo Technopark, 2025', file: 'sertifikat-5.jpeg' },
+  { nama: 'Pelatihan Cyber Security Awareness', penerbit: 'Solo Technopark, 2025', file: 'sertifikat-6.jpeg' },
+  { nama: 'Panitia Pelatihan Wirausaha Berdampak', penerbit: 'Divisi Riset Inkubator Bisnis dan Teknologi Solo Technopark, 2025', file: 'sertifikat-7.png' },
+  { nama: 'Administrasi Program EDUBLOX 2025', penerbit: 'UPTD Kawasan Sains dan Teknologi Solo Technopark, 2025', file: 'sertifikat-8.jpeg' },
+  { nama: 'Webinar Informatika "AI Untuk Programmer: Menulis Kode Dalam Sekejap"', penerbit: 'Fakultas Ilmu Komputer Universitas Duta Bangsa Surakarta, 2025', file: 'sertifikat-9.jpeg' },
+  { nama: 'International Entrepreneurship Seminar "Information Technology Based Entrepreneurship and Global Competitive Halal Products"', penerbit: 'Universitas Duta Bangsa Surakarta, 2025', file: 'sertifikat-10.jpg' },
+  { nama: 'Pemakalah Seminar Nasional Teknologi Informasi dan Bisnis (SENATIB)', penerbit: 'Fakultas Ilmu Komputer Universitas Duta Bangsa Surakarta, 2025', file: 'sertifikat-11.jpg' },
+  { nama: 'AI Ignition Training: From Basic to Breakthrough in AI', penerbit: 'KUMPUL.ID, 2025', file: 'sertifikat-12.jpg' },
+  { nama: 'Visiting Lecture "The Effect of Computer Science in Sustainability Development"', penerbit: 'Universitas Duta Bangsa Surakarta, 2025', file: 'sertifikat-13.jpg' },
+  { nama: 'Seminar Nasional Hybrid "Secure The Future: Strategi Keamanan di Era Inovasi Digital"', penerbit: 'HMPTI Universitas Duta Bangsa Surakarta, 2025', file: 'sertifikat-14.jpg' },
+  { nama: 'Sertifikat Penghargaan Volunteer Pekan Paralimpiade Nasional PEPARNAS XVII', penerbit: 'Panitia Besar PEPARNAS XVII, 2024', file: 'sertifikat-15.jpeg' },
+  { nama: 'Seminar Nasional AMIKOM Surakarta (SEMNASA)', penerbit: 'STMIK AMIKOM Surakarta, 2024', file: 'sertifikat-16.jpg' },
+  { nama: 'Seminar Nasional Teknologi Informasi dan Bisnis (SENATIB)', penerbit: 'Universitas Duta Bangsa Surakarta, 2024', file: 'sertifikat-17.jpeg' },
+  { nama: 'Kuliah Pakar "Smart City: Menghubungkan Kota untuk Masa Depan yang Lebih Baik"', penerbit: 'Program Studi Teknik Informatika Universitas Duta Bangsa Surakarta, 2023', file: 'sertifikat-18.jpg' },
+  { nama: 'Sertifikat Kepengurusan Sekretaris OSIS 2019/2020', penerbit: 'SMA Warga Surakarta, 2020', file: 'sertifikat-19.jpeg' }
 ];
 
 const grid = document.getElementById('cert-grid');
